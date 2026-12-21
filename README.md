@@ -267,6 +267,7 @@ Each paper is listed with:
 | LLM Agents for Social Media Analysis | L. Chen et al. | ICWSM | 2023 | [Link](https://arxiv.org/abs/xxxx.xxxxx) |
 | Creative Writing Support with LLM Agents | F. Smith et al. | NAACL | 2024 | [Link](https://arxiv.org/abs/xxxx.xxxxx) |
 | LLM Agents in Archaeological Research | M. Allen et al. | arXiv | 2024 | [Link](https://arxiv.org/abs/xxxx.xxxxx) |
+| ReMynd | Desktop app that gives your computer local photographic memory for you and your AI agents; works with Claude Code, Codex, or any MCP agent. | - | - | [remyndai.com](https://remyndai.com) |
 
 ## 8. Surveys & Reviews
 
